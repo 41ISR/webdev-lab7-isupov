@@ -5,10 +5,14 @@
       "content": "fdsf",
       "userId": 1,
       "username": "pasha",
-      "likes": 0,
-      "reports": 0,
-      "likedBy": [],
-      "reportedBy": [],
+      "likes": 1,
+      "reports": 1,
+      "likedBy": [
+        2
+      ],
+      "reportedBy": [
+        2
+      ],
       "createdAt": "2025-10-07T16:45:52.058Z"
     },
     {
@@ -16,11 +20,54 @@
       "content": "dsa",
       "userId": 1,
       "username": "pasha",
+      "likes": 1,
+      "reports": 1,
+      "likedBy": [
+        2
+      ],
+      "reportedBy": [
+        2
+      ],
+      "createdAt": "2025-10-07T16:48:09.503Z"
+    },
+    {
+      "id": 3,
+      "content": "ыуваыуваыуваыуа",
+      "userId": 2,
+      "username": "nsssssd12345",
+      "likes": 1,
+      "reports": 0,
+      "likedBy": [
+        2
+      ],
+      "reportedBy": [],
+      "createdAt": "2025-12-17T14:37:52.316Z"
+    },
+    {
+      "id": 4,
+      "content": "смслрпслпслрпслрпаслрпимслрпалрпсмлнрпсслрпсмлгнеплдорпмдлопаасдопрсморпсодрпсо",
+      "userId": 2,
+      "username": "nsssssd12345",
       "likes": 0,
       "reports": 0,
       "likedBy": [],
       "reportedBy": [],
-      "createdAt": "2025-10-07T16:48:09.503Z"
+      "createdAt": "2025-12-17T14:47:30.270Z"
+    },
+    {
+      "id": 5,
+      "content": "Текст сообщения (макс 500 символов)",
+      "userId": 4,
+      "username": "bfgdbdf",
+      "likes": 1,
+      "reports": 1,
+      "likedBy": [
+        4
+      ],
+      "reportedBy": [
+        4
+      ],
+      "createdAt": "2025-12-17T16:35:10.995Z"
     }
   ],
   "users": [
@@ -30,6 +77,27 @@
       "email": "pasha@example.com",
       "password": "$2b$10$h92e990XlgD1hreAWfLzKuWrwWgP9j8IWJRQPn72u3MJZTt3yLWRC",
       "createdAt": "2025-10-07T16:22:34.688Z"
+    },
+    {
+      "id": 2,
+      "username": "nsssssd12345",
+      "email": "isupov_kostya@bk.ru",
+      "password": "$2b$10$4xxb3vS2CxLcoBzlqSMZ0O5vp7WxhhDoAKdXh26SVQfotJahDlddy",
+      "createdAt": "2025-12-17T14:36:43.452Z"
+    },
+    {
+      "id": 3,
+      "username": "sdfsdff",
+      "email": "sdffdfd@mail.ru",
+      "password": "$2b$10$fggFGLGIzokL08eU046bP.VtD8cGnGUyOJIG4f0MzrzCzfvFdk.cq",
+      "createdAt": "2025-12-17T14:55:10.510Z"
+    },
+    {
+      "id": 4,
+      "username": "bfgdbdf",
+      "email": "fdsvbfdbv@vf.ree",
+      "password": "$2b$10$bIC7TC7Fqc6JrPFT1mv6h.13sTHqYHWTbGNlH3DyyCbo4UdFym3mK",
+      "createdAt": "2025-12-17T16:26:55.683Z"
     }
   ]
 }

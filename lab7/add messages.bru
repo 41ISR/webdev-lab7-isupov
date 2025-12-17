@@ -1,0 +1,26 @@
+meta {
+  name: add messages
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:3001/api/messages
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYmZnZGJkZiIsImlhdCI6MTc2NTk4ODgxNSwiZXhwIjoxNzY2MDc1MjE1fQ.nVOPxORAl-K0JbuRlh3j68zUCgCKBBZ8tRNRnX9v53g
+}
+
+body:json {
+  {
+    "content": "Текст сообщения (макс 500 символов)"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,24 @@
+meta {
+  name: report
+  type: http
+  seq: 7
+}
+
+post {
+  url: http://localhost:3001/api/messages/:id/report
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: 5
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYmZnZGJkZiIsImlhdCI6MTc2NTk4OTIyNCwiZXhwIjoxNzY2MDc1NjI0fQ.4eD8sDkDhuPJRQxGQ6Y5JdsRF8wXlpFPuh0HlcqlAjY
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
