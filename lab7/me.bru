@@ -1,0 +1,29 @@
+meta {
+  name: me
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:3001/api/auth/me
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization:  Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYmZnZGJkZiIsImlhdCI6MTc2NTk4ODg3NiwiZXhwIjoxNzY2MDc1Mjc2fQ.OWS-UPiNhkyFctEi9nrakdTKTIS88LCVPFo152JPT6E
+}
+
+body:json {
+  {
+    "id": 4,
+    "username": "bfgdbdf",
+    "email": "fdsvbfdbv@vf.ree",
+    "createdAt": "2025-11-06T12:00:00.000Z"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
